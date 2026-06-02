@@ -1,0 +1,2 @@
+# EstatesAI
+EstatesAI MVP
